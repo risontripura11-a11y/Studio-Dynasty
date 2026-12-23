@@ -1,85 +1,146 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#2b2520">
-  <meta name="description" content="Studio Dynasty — branding, graphic design, website design and digital marketing by Sujan Tripura.">
-  <title>Studio Dynasty | Branding & Digital Design</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root{--sand:#e6e0c8;--light:#faf8f5;--terra:#8c5338;--dark:#2b2520;--muted:#655b50;--line:rgba(43,37,32,.13)}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--sand);color:var(--dark);font:16px/1.7 'Plus Jakarta Sans',sans-serif}
-    a{color:inherit}.wrap{width:min(1120px,88%);margin:auto}.nav{position:sticky;top:0;z-index:5;background:rgba(230,224,200,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-    .navin{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-weight:700;letter-spacing:.14em;font-size:.82rem}
-    .links{display:flex;gap:24px;flex-wrap:wrap}.links a{text-decoration:none;font-size:.82rem}.hero{padding:100px 0 110px;display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:center}
-    .eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:.72rem;color:var(--terra);font-weight:700}h1,h2,h3{font-family:'Cormorant Garamond',serif;line-height:1.05;margin:0}
-    .hero h1{font-size:clamp(3.5rem,8vw,6.6rem);max-width:760px;margin:20px 0}.hero p{max-width:600px;color:var(--muted)}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;text-decoration:none;padding:13px 20px;border:1px solid var(--terra);background:var(--terra);color:white;border-radius:4px;font-size:.85rem}
-    .btn.alt{background:transparent;color:var(--terra)}.feature{background:var(--dark);color:var(--light);padding:38px;border-radius:8px;min-height:310px;display:flex;flex-direction:column;justify-content:space-between}
-    .feature h2{font-size:2.5rem}.feature p{color:#d8cfc2}.section{padding:82px 0}.white{background:var(--light)}.section h2{font-size:clamp(2.7rem,5vw,4rem);margin:10px 0 32px}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;padding:26px;border:1px solid var(--line);border-radius:6px}
-    .card h3{font-size:1.8rem;color:var(--terra);margin-bottom:10px}.card p{font-size:.9rem;color:var(--muted);margin:0}
-    .pricing{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.price{background:var(--light);padding:24px;border:1px solid var(--line);border-radius:6px}
-    .price h3{font-size:1.7rem}.amount{font-weight:700;color:var(--terra);margin:12px 0}.small{font-size:.85rem;color:var(--muted)}
-    .contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.contact-list{display:grid;gap:12px}
-    .contact-list a{background:var(--sand);padding:16px 18px;border:1px solid var(--line);border-radius:5px;text-decoration:none}
-    .contact-list strong{display:block;color:var(--terra);font-size:.75rem;text-transform:uppercase;letter-spacing:.1em}
-    footer{background:var(--dark);color:var(--sand);padding:28px 0;font-size:.8rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    @media(max-width:760px){.navin{align-items:flex-start;padding:16px 0;flex-direction:column}.links{gap:12px}.hero{grid-template-columns:1fr;padding:65px 0}.feature{min-height:230px}.grid,.pricing,.contact{grid-template-columns:1fr}.section{padding:60px 0}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090908">
+<meta name="description" content="Studio Dynasty is an independent creative studio in Khagrachari, Bangladesh, creating brand identities, graphic design, YouTube and social creative, and responsive websites for clients worldwide.">
+<link rel="canonical" href="https://studiodynastybd.homes/">
+<title>Studio Dynasty — Branding, Design & Creative Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090908;--surface:#11110f;--surface2:#171612;--cream:#f0eadf;--muted:#aaa397;--gold:#c5a36b;--gold2:#e2c995;--line:rgba(210,177,119,.2);--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--cream);font:15px/1.75 var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit}.wrap{width:min(1160px,88%);margin:auto}.topline{height:3px;background:linear-gradient(90deg,#6c4f2a,var(--gold2),#6c4f2a)}
+header{position:sticky;top:0;z-index:10;background:rgba(9,9,8,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:80px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.mark{width:43px;height:43px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold2);font:600 21px var(--serif);letter-spacing:-.08em}.brand b{display:block;font-size:11px;letter-spacing:.2em}.brand small{display:block;color:var(--muted);font-size:8px;letter-spacing:.22em;margin-top:3px}.links{display:flex;align-items:center;gap:27px}.links a{font-size:10px;letter-spacing:.13em;text-transform:uppercase;text-decoration:none;color:#d0c9bd}.links a:hover{color:var(--gold2)}.links .navcta{border:1px solid var(--gold);padding:10px 15px;color:var(--gold2)}.menubtn{display:none;background:none;color:var(--cream);border:1px solid var(--line);padding:8px 12px}
+.hero{min-height:670px;display:flex;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 82% 46%,rgba(173,130,65,.15),transparent 43%),linear-gradient(120deg,#090908 45%,#13110d)}.hero:after{content:"";position:absolute;right:-9%;top:8%;width:630px;height:630px;border:1px solid rgba(210,177,119,.13);border-radius:50%;box-shadow:0 0 0 55px rgba(210,177,119,.025),0 0 0 110px rgba(210,177,119,.018)}.hero .inner{position:relative;z-index:1;padding:95px 0 90px;max-width:850px}.eyebrow{font-size:9px;letter-spacing:.27em;text-transform:uppercase;color:var(--gold);font-weight:600}.eyebrow:before{content:"";display:inline-block;width:26px;height:1px;background:var(--gold);vertical-align:middle;margin:0 12px 3px 0}h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;margin:0}h1{font-size:clamp(3.5rem,8vw,7.1rem);letter-spacing:-.055em;margin:25px 0 22px;max-width:850px}h1 em{color:var(--gold2)}.lead{max-width:590px;color:#bdb6aa;font-size:15px;line-height:1.95}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:31px}.btn{display:inline-flex;align-items:center;gap:14px;padding:14px 20px;background:var(--gold);border:1px solid var(--gold);color:#15120d;text-decoration:none;text-transform:uppercase;font-size:9px;font-weight:700;letter-spacing:.13em;transition:.2s}.btn:hover{background:var(--gold2);transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--gold2)}.btn.outline:hover{background:rgba(197,163,107,.1)}.herofoot{display:flex;gap:40px;flex-wrap:wrap;margin-top:68px;color:#8f887d;font-size:9px;letter-spacing:.16em;text-transform:uppercase}.herofoot strong{display:block;color:var(--cream);font-size:10px;letter-spacing:.06em;font-weight:500;margin-top:5px}
+.section{padding:94px 0}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:38px}.section h2{font-size:clamp(2.7rem,5.5vw,4.4rem);letter-spacing:-.04em;margin-top:13px}.intro{max-width:400px;color:var(--muted);font-size:12px;margin:0 0 4px}.services{background:#10100e}.grid3{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.service{padding:26px 25px;min-height:208px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.018),transparent 70%);transition:background .2s}.service:hover{background:rgba(197,163,107,.07)}.num{font-size:9px;letter-spacing:.18em;color:var(--gold)}.service h3{font-size:25px;margin:24px 0 9px}.service p{font-size:11px;color:var(--muted);line-height:1.85;margin:0}
+.work{background:linear-gradient(120deg,#15130f,#0c0c0a)}.workgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.workcard{border:1px solid var(--line);background:var(--surface);min-height:250px;padding:30px;display:flex;flex-direction:column;justify-content:end;position:relative;overflow:hidden}.workcard:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 15%,rgba(197,163,107,.16),transparent 44%);pointer-events:none}.workcard>*{position:relative}.workcard .num{margin-bottom:auto}.workcard h3{font-size:29px;margin:35px 0 10px}.workcard p{font-size:12px;color:var(--muted);max-width:430px;margin:0}.workcard a{color:var(--gold2);font-size:10px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;margin-top:18px}
+.pricing{background:var(--bg)}.pricegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.price{background:#10100e;padding:28px 25px;min-height:340px;display:flex;flex-direction:column}.price .num{margin-bottom:24px}.price h3{font-size:25px;min-height:58px}.amount{font-size:22px;color:var(--gold2);font-weight:600;margin:13px 0}.price ul{padding-left:18px;margin:8px 0 20px;color:#b9b1a4;font-size:11px;line-height:1.9}.price .timeline{font-size:10px;color:#8e877b;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}.price .btn{margin-top:17px;align-self:flex-start;padding:11px 13px;font-size:8px}.pricingnote{font-size:10px;color:#8e877b;margin-top:17px;max-width:850px}
+.about{background:#11100e;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.aboutgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:start}.about h2{max-width:460px}.aboutcopy{color:#bcb4a7;font-size:13px;line-height:2}.aboutcopy p{margin:0 0 18px}.principles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}.principle{border:1px solid var(--line);padding:15px}.principle strong{display:block;color:var(--gold2);font:500 18px var(--serif)}.principle span{font-size:10px;color:var(--muted)}
+.faq{background:var(--bg)}.faqgrid{display:grid;grid-template-columns:.7fr 1.3fr;gap:65px}.faq h2{max-width:400px}.faqitem{padding:17px 0;border-bottom:1px solid var(--line)}.faqitem h3{font:600 12px var(--sans);color:var(--gold2);letter-spacing:.02em}.faqitem p{font-size:11px;color:var(--muted);margin:7px 0 0}
+.contact{background:radial-gradient(ellipse at 80% 80%,rgba(174,130,65,.11),transparent 45%),#11100d}.contactgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px}.contact h2{max-width:500px}.contactcopy{color:var(--muted);font-size:12px;max-width:410px;margin:18px 0 26px}.contactcards{display:grid;grid-template-columns:1fr 1fr;gap:12px}.contactcard{display:block;text-decoration:none;background:#0c0c0a;border:1px solid var(--line);padding:19px;transition:.2s}.contactcard:hover{border-color:var(--gold);transform:translateY(-2px)}.contactcard b{display:block;font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:7px}.contactcard span{font-size:11px;overflow-wrap:anywhere}.location{font-size:10px;color:#8f887d;margin-top:20px}
+footer{background:#070706;border-top:1px solid var(--line);padding:27px 0;color:#938b7e}.foot{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:9px;letter-spacing:.07em}.foot strong{color:var(--gold2);font-weight:500}.foot a{color:var(--gold2);text-decoration:none}
+@media(max-width:800px){.nav{height:70px}.menubtn{display:block}.links{display:none;position:absolute;top:69px;left:0;right:0;padding:20px 6%;background:#0b0b09;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:16px}.links.open{display:flex}.links .navcta{text-align:center}.hero{min-height:610px}.hero .inner{padding:75px 0}.herofoot{margin-top:48px;gap:23px}.section{padding:72px 0}.sectionhead{display:block}.intro{margin-top:16px}.grid3{grid-template-columns:repeat(2,1fr)}.pricegrid{grid-template-columns:1fr}.price{min-height:0}.price h3{min-height:0}.aboutgrid,.faqgrid,.contactgrid{grid-template-columns:1fr;gap:28px}}
+@media(max-width:540px){.hero{min-height:570px}.hero:after{width:390px;height:390px;right:-62%;top:18%}h1{font-size:clamp(3.1rem,14vw,4.7rem)}.lead{font-size:13px}.herofoot{display:grid;grid-template-columns:1fr 1fr;row-gap:18px}.grid3,.workgrid,.contactcards{grid-template-columns:1fr}.service{min-height:175px}.workcard{min-height:225px}.section h2{font-size:2.9rem}.principles{grid-template-columns:1fr 1fr}.foot{display:grid;gap:9px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+.livebar{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:610px}
+.livecard{border:1px solid var(--line);background:rgba(14,14,12,.78);padding:15px 17px;min-height:82px}
+.livecard .live-label{display:block;color:var(--gold);font-size:8px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:5px}
+.livecard strong{font:500 18px var(--serif);color:var(--cream);display:block}
+.livecard small{display:block;color:var(--muted);font-size:9px;margin-top:3px}
+.livecard .weatherline{display:flex;align-items:center;gap:9px}
+.weathericon{font-size:23px;line-height:1}
+@media(max-width:540px){.livebar{grid-template-columns:1fr;max-width:100%}.livecard{min-height:74px}}
+
+</style>
 </head>
 <body>
-  <header class="nav"><div class="wrap navin">
-    <a class="logo" href="#top" style="text-decoration:none">STUDIO DYNASTY</a>
-    <nav class="links" aria-label="Main navigation"><a href="#services">Services</a><a href="#pricing">Packages</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-  </div></header>
-  <main id="top">
-    <section class="wrap hero">
-      <div><div class="eyebrow">Independent creative studio · Bangladesh</div>
-        <h1>Make your brand <em>impossible</em> to overlook.</h1>
-        <p>Studio Dynasty builds thoughtful brand identities, polished digital experiences and creative campaigns for businesses ready to grow with confidence.</p>
-        <div class="actions"><a class="btn" href="https://wa.me/8801857777749?text=Hello%20Studio%20Dynasty%2C%20I%27d%20like%20to%20discuss%20a%20project.">Start a project</a><a class="btn alt" href="#services">Explore services</a></div>
-      </div>
-      <aside class="feature"><div class="eyebrow" style="color:#d5b98a">Creative direction · Design · Digital</div>
-        <div><h2>Ideas with purpose.<br>Design with impact.</h2><p>Strategy-led creativity for brands, creators and growing businesses.</p></div>
-        <div class="eyebrow" style="color:#d5b98a">Studio Dynasty / 2026</div>
-      </aside>
-    </section>
-    <section class="section white" id="services"><div class="wrap"><div class="eyebrow">What we do</div><h2>Creative services</h2>
-      <div class="grid">
-        <article class="card"><h3>Brand identity</h3><p>Logo systems, brand colors, typography and practical guidelines that make your business recognizable and consistent.</p></article>
-        <article class="card"><h3>Graphic design</h3><p>Social media creatives, ad campaigns, posters, thumbnails and marketing materials designed to communicate clearly.</p></article>
-        <article class="card"><h3>Web design</h3><p>Responsive websites and landing pages that present your offer professionally and help visitors take action.</p></article>
-        <article class="card"><h3>Digital marketing</h3><p>Campaign visuals, page optimization and creative direction to support stronger online visibility.</p></article>
-        <article class="card"><h3>Creator visuals</h3><p>YouTube thumbnails, channel art and short-form video covers for creators building a distinctive presence.</p></article>
-        <article class="card"><h3>Creative consulting</h3><p>Practical guidance on visual direction, content presentation and building a coherent brand experience.</p></article>
-      </div>
-    </div></section>
-    <section class="section" id="pricing"><div class="wrap"><div class="eyebrow">Transparent starting rates</div><h2>Selected packages</h2>
-      <div class="pricing">
-        <article class="price"><h3>Starter Brand Kit</h3><div class="amount">৳4,500 · $45</div><p class="small">Logo concepts, color palette, typography pairing and export-ready brand files.</p></article>
-        <article class="price"><h3>Complete Brand Identity</h3><div class="amount">৳10,500 · $100</div><p class="small">A cohesive visual system with logo concepts, brand guide and essential business assets.</p></article>
-        <article class="price"><h3>Creative Support</h3><div class="amount">৳8,500/mo · $80/mo</div><p class="small">Monthly social creatives and creator visuals with ongoing design support.</p></article>
-        <article class="price"><h3>Business Website</h3><div class="amount">৳22,000 · $210</div><p class="small">Up to five responsive pages, basic SEO and domain connection support.</p></article>
-      </div><p class="small">Prices are indicative starting packages. Final quotes depend on scope, content and delivery requirements.</p>
-    </div></section>
-    <section class="section white" id="about"><div class="wrap contact">
-      <div><div class="eyebrow">The studio</div><h2>Design that gives good ideas a clear voice.</h2></div>
-      <p class="small">Studio Dynasty is an independent branding and digital design studio led by Sujan Bikash Tripura. We combine thoughtful visual storytelling with practical design to help businesses and creators show up consistently across digital platforms.</p>
-    </div></section>
-    <section class="section" id="contact"><div class="wrap contact">
-      <div><div class="eyebrow">Let’s create something meaningful</div><h2>Have a project in mind?</h2><p class="small">Tell us what you are building. We’ll discuss the right creative direction and next steps.</p><a class="btn" href="https://wa.me/8801857777749?text=Hello%20Studio%20Dynasty%2C%20I%27d%20like%20a%20project%20quote.">Chat on WhatsApp</a></div>
-      <div class="contact-list">
-        <a href="mailto:shujantripura95@gmail.com"><strong>Email</strong>shujantripura95@gmail.com</a>
-        <a href="https://wa.me/8801857777749"><strong>WhatsApp</strong>+880 1857-777749</a>
-        <a href="https://www.facebook.com/shujantri" target="_blank" rel="noopener"><strong>Facebook</strong>Studio Dynasty / Facebook</a>
-        <a href="https://www.youtube.com/@tripurasujanbd" target="_blank" rel="noopener"><strong>YouTube</strong>@tripurasujanbd</a>
-      </div>
-    </div></section>
-  </main>
-  <footer><div class="wrap foot"><span>© 2026 Studio Dynasty. All rights reserved.</span><span>Branding · Graphic Design · Web · Digital Marketing</span></div></footer>
-</body>
-</html>
+<div class="topline"></div>
+<header><div class="wrap nav">
+<a class="brand" href="#top"><span class="mark">SD</span><span><b>STUDIO DYNASTY</b><small>WHERE VISION BECOMES LEGACY</small></span></a>
+<button class="menubtn" aria-expanded="false" aria-controls="navlinks">MENU</button>
+<nav class="links" id="navlinks"><a href="#work">Work</a><a href="#services">Services</a><a href="#pricing">Packages</a><a href="#about">About</a><a href="#faqs">FAQ</a><a href="#contact" class="navcta">Start a project ↗</a></nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap"><div class="inner">
+<div class="eyebrow">Independent creative studio · Khagrachari, Bangladesh · Working worldwide</div>
+<h1>Ideas deserve an identity that <em>leaves a mark.</em></h1>
+<p class="lead">We build distinctive brands, thoughtful digital experiences and creative content for people ready to make their mark.</p>
+<div class="buttons"><a class="btn" href="https://wa.me/8801857777749?text=Hello%20Studio%20Dynasty%2C%20I%27d%20like%20to%20discuss%20a%20project.">Start a project ↗</a><a class="btn outline" href="#work">Explore our work ↓</a></div>
+<div class="livebar" aria-label="Live local date, time and weather">
+  <div class="livecard"><span class="live-label">Bangladesh local time</span><strong id="local-time">Loading time…</strong><small id="local-date">Asia/Dhaka · UTC+6</small></div>
+  <div class="livecard"><span class="live-label">Khagrachari weather</span><div class="weatherline"><span class="weathericon" id="weather-icon">☁</span><strong id="weather-temp">Loading…</strong></div><small id="weather-detail" aria-live="polite">Live conditions · Updating automatically</small></div>
+</div>
+<div class="herofoot"><div>01 / Strategy<strong>Strategy-led identity</strong></div><div>02 / Craft<strong>Thoughtful design</strong></div><div>03 / Delivery<strong>Ready-to-use assets</strong></div></div>
+</div></div></section>
+<section class="section services" id="services"><div class="wrap">
+<div class="sectionhead"><div><div class="eyebrow">What we do / Services</div><h2>Creative solutions,<br>built around your vision.</h2></div><p class="intro">From the first spark of an idea to the final digital experience, we help your business show up with clarity and confidence.</p></div>
+<div class="grid3">
+<article class="service"><span class="num">01 / BRAND</span><h3>Brand identity</h3><p>Logo systems, brand guidelines, colour and typography systems, stationery and cohesive brand assets.</p></article>
+<article class="service"><span class="num">02 / GRAPHIC</span><h3>Graphic & social design</h3><p>Campaign visuals, social media creatives, advertisements, promotional graphics and templates.</p></article>
+<article class="service"><span class="num">03 / CREATOR</span><h3>YouTube creative</h3><p>Channel identity, thumbnails, banners and visual storytelling for creators and growing channels.</p></article>
+<article class="service"><span class="num">04 / DIGITAL</span><h3>Website design</h3><p>Responsive websites and landing pages that make your offer easy to understand and act on.</p></article>
+<article class="service"><span class="num">05 / PRODUCTION</span><h3>Creative production</h3><p>Visual concepts, content direction and creative assets that bring stories to life.</p></article>
+<article class="service"><span class="num">06 / PARTNERSHIP</span><h3>Ongoing creative support</h3><p>Consistent monthly design support for brands that need a dependable creative partner.</p></article>
+</div></div></section>
+<section class="section work" id="work"><div class="wrap">
+<div class="sectionhead"><div><div class="eyebrow">Selected work / Projects & creative practice</div><h2>Ideas made visible.</h2></div><p class="intro">A selection of the studio's client work and creative practice.</p></div>
+<div class="workgrid">
+<article class="workcard"><span class="num">PROJECT 01 / E-COMMERCE</span><h3>Aura & Gadgets</h3><p>A digital storefront project for accessories and everyday essentials, designed to make products feel clear, approachable and ready to explore.</p><a href="https://www.facebook.com/auragadget26" target="_blank" rel="noopener">Explore the project ↗</a></article>
+<article class="workcard"><span class="num">PROJECT 02 / STORYTELLING</span><h3>Creative storytelling & channel design</h3><p>Our creative practice also explores Tripura heritage, Bangladeshi nature and community stories through digital content.</p><a href="https://www.youtube.com/@tripurasujanbd" target="_blank" rel="noopener">Watch the YouTube channel ↗</a></article>
+</div></div></section>
+<section class="section pricing" id="pricing"><div class="wrap">
+<div class="sectionhead"><div><div class="eyebrow">Investment / Packages</div><h2>Clear starting points.<br>Thoughtful outcomes.</h2></div><p class="intro">Transparent starting prices for local and international clients. Final quotes depend on scope and deliverables.</p></div>
+<div class="pricegrid">
+<article class="price"><span class="num">PACKAGE 01</span><h3>Starter Brand Kit</h3><div class="amount">৳4,500 / $45</div><ul><li>Primary logo</li><li>2 logo concepts</li><li>Secondary mark</li><li>Colour palette & font pairing</li><li>PNG, JPG and SVG exports</li></ul><div class="timeline">Typical timeline: 3–4 days</div><a class="btn" href="https://wa.me/8801857777749?text=I%27m%20interested%20in%20the%20Starter%20Brand%20Kit.">Enquire ↗</a></article>
+<article class="price"><span class="num">PACKAGE 02</span><h3>Complete Brand Identity</h3><div class="amount">৳10,500 / $100</div><ul><li>3 logo concepts</li><li>Brand style guide PDF</li><li>Facebook and YouTube banners</li><li>Social avatars</li><li>Business card and letterhead templates</li></ul><div class="timeline">Typical timeline: 5–7 days</div><a class="btn" href="https://wa.me/8801857777749?text=I%27m%20interested%20in%20Complete%20Brand%20Identity.">Enquire ↗</a></article>
+<article class="price"><span class="num">PACKAGE 03</span><h3>Creative Support</h3><div class="amount">৳8,500 / $80</div><ul><li>12 social or ad creatives</li><li>4 YouTube thumbnails</li><li>Editable Canva or PSD templates</li><li>Priority turnaround</li><li>Monthly retainer; scope agreed in advance</li></ul><div class="timeline">Monthly creative support</div><a class="btn" href="https://wa.me/8801857777749?text=I%27m%20interested%20in%20Creative%20Support.">Enquire ↗</a></article>
+</div>
+<p class="pricingnote">Website and digital design projects are scoped and quoted individually. Every package includes two structured revision rounds. Extra revisions: ৳500 / $5 each. Payment: 50% to book, 50% on approval before source-file handover.</p>
+</div></section>
+<section class="section about" id="about"><div class="wrap aboutgrid">
+<div><div class="eyebrow">The person behind the studio</div><h2>A personal approach. A studio mindset.</h2></div>
+<div class="aboutcopy"><p>I'm Sujan Bikash Tripura, founder of Studio Dynasty, based in Khagrachari, Bangladesh. I work with creators, entrepreneurs and growing businesses to turn ideas into clear, memorable visual identities and digital experiences.</p><p>My approach is collaborative and practical: understand the story, find the right creative direction, refine the details and deliver assets you can confidently use.</p><p>One identity. One creative direction. One lasting impression.</p>
+<div class="principles"><div class="principle"><strong>Purpose</strong><span>Design communicates something meaningful.</span></div><div class="principle"><strong>Clarity</strong><span>A strong idea deserves clear expression.</span></div><div class="principle"><strong>Craft</strong><span>Thoughtful details make the difference.</span></div><div class="principle"><strong>Connection</strong><span>Creative work brings people closer to a story.</span></div></div>
+</div></div></section>
+<section class="section faq" id="faqs"><div class="wrap faqgrid"><div><div class="eyebrow">Good to know / FAQ</div><h2>A few things before we begin.</h2></div><div>
+<div class="faqitem"><h3>Do you work with international clients?</h3><p>Yes. Studio Dynasty is based in Bangladesh and welcomes both local and international projects. Quotes are shared in BDT for local clients and USD for international clients.</p></div>
+<div class="faqitem"><h3>How does a project begin?</h3><p>Send a short brief with your goals, required deliverables and deadline. We clarify the scope, confirm the price and timeline, then begin after the booking payment.</p></div>
+<div class="faqitem"><h3>How many revisions are included?</h3><p>Two structured revision rounds are included in each package. Additional rounds are ৳500 / $5 each.</p></div>
+<div class="faqitem"><h3>How do payments work?</h3><p>50% is paid to book the project and 50% after approval, before final source-file handover.</p></div>
+<div class="faqitem"><h3>Can I request a custom website or larger project?</h3><p>Absolutely. Website and larger digital projects are scoped individually. Share your requirements and we will prepare a suitable quote and timeline.</p></div>
+</div></div></section>
+<section class="section contact" id="contact"><div class="wrap contactgrid">
+<div><div class="eyebrow">Have a project in mind?</div><h2>Let's make something remarkable.</h2><p class="contactcopy">Tell us what you're building, what you need and when you need it. We'll reply with a clear next step.</p><a class="btn" href="https://wa.me/8801857777749?text=Hello%20Studio%20Dynasty%2C%20I%27d%20like%20to%20discuss%20a%20project.">Start on WhatsApp ↗</a></div>
+<div><div class="contactcards">
+<a class="contactcard" href="mailto:shujantripura95@gmail.com"><b>Email</b><span>shujantripura95@gmail.com</span></a>
+<a class="contactcard" href="https://wa.me/8801857777749"><b>WhatsApp</b><span>+880 1857-777749</span></a>
+<a class="contactcard" href="https://www.facebook.com/shujantri" target="_blank" rel="noopener"><b>Facebook</b><span>Studio Dynasty ↗</span></a>
+<a class="contactcard" href="https://www.youtube.com/@tripurasujanbd" target="_blank" rel="noopener"><b>YouTube</b><span>@tripurasujanbd ↗</span></a>
+</div><p class="location">Khagrachari, Chattogram Hill Tracts, Bangladesh · Working worldwide</p></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year">2026</span> <strong>Studio Dynasty — Sujan Bikash Tripura.</strong> All rights reserved.</span><span>Where Vision Becomes Legacy.</span><a href="#top">Back to top ↑</a></div></footer>
+<script>
+const menu=document.querySelector('.menubtn'),links=document.querySelector('.links');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'CLOSE':'MENU'});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='MENU'}));
+
+document.getElementById('year').textContent=new Date().getFullYear();
+
+const timeNode=document.getElementById('local-time');
+const dateNode=document.getElementById('local-date');
+function updateLocalClock(){
+ const now=new Date();
+ timeNode.textContent=new Intl.DateTimeFormat('en-BD',{timeZone:'Asia/Dhaka',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true}).format(now);
+ dateNode.textContent=new Intl.DateTimeFormat('en-BD',{timeZone:'Asia/Dhaka',weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(now)+' · Bangladesh';
+}
+updateLocalClock();setInterval(updateLocalClock,1000);
+
+const weatherText={
+ 0:['☀','Clear sky'],1:['🌤','Mainly clear'],2:['⛅','Partly cloudy'],3:['☁','Overcast'],
+ 45:['🌫','Fog'],48:['🌫','Depositing rime fog'],51:['🌦','Light drizzle'],53:['🌦','Drizzle'],
+ 55:['🌧','Dense drizzle'],56:['🌧','Freezing drizzle'],57:['🌧','Freezing drizzle'],
+ 61:['🌦','Light rain'],63:['🌧','Moderate rain'],65:['🌧','Heavy rain'],
+ 66:['🌧','Freezing rain'],67:['🌧','Heavy freezing rain'],71:['🌨','Light snow'],
+ 73:['🌨','Moderate snow'],75:['❄','Heavy snow'],77:['🌨','Snow grains'],
+ 80:['🌦','Rain showers'],81:['🌧','Moderate rain showers'],82:['⛈','Violent rain showers'],
+ 85:['🌨','Snow showers'],86:['❄','Heavy snow showers'],95:['⛈','Thunderstorm'],
+ 96:['⛈','Thunderstorm with hail'],99:['⛈','Severe thunderstorm']
+};
+async function updateWeather(){
+ const temp=document.getElementById('weather-temp'),detail=document.getElementById('weather-detail'),icon=document.getElementById('weather-icon');
+ try{
+  const response=await fetch('https://api.open-meteo.com/v1/forecast?latitude=23.1192&longitude=91.9847&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&timezone=Asia%2FDhaka');
+  if(!response.ok) throw new Error('Weather service unavailable');
+  const data=await response.json(),c=data.current,desc=weatherText[c.weather_code]||['🌡','Current conditions'];
+  icon.textContent=desc[0];temp.textContent=Math.round(c.temperature_2m)+'°C';
+  detail.textContent=desc[1]+' · Feels '+Math.round(c.apparent_temperature)+'°C · Humidity '+c.relative_humidity_2m+'% · Wind '+Math.round(c.wind_speed_10m)+' km/h';
+ }catch(e){icon.textContent='—';temp.textContent='Unavailable';detail.textContent='Weather could not load. Check your connection and refresh.';}
+}
+updateWeather();setInterval(updateWeather,15*60*1000);
+
+</script>
+</body></html>
